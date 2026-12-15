@@ -260,20 +260,6 @@ server {
 
     gzip_static on;
 
-    brotli on;
-    brotli_comp_level 7;
-    brotli_types 
-        text/plain 
-        text/css 
-        text/javascript 
-        application/javascript 
-        application/json 
-        application/wasm 
-        image/svg+xml 
-        application/xml;
-
-    brotli_static on;
-
     client_max_body_size 50M;
 
     root /var/www/$NAME/public;
